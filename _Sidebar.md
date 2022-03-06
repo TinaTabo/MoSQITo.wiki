@@ -1,4 +1,4 @@
-[Página Principal](https://github.com/TinaTabo/MoSQITo/wiki)
+[Home](https://github.com/TinaTabo/MoSQITo/wiki)
 
 ## Documentation
 
