@@ -20,6 +20,19 @@ So, let's get started...
  * [9. GITHUB: HOW TO MAKE A PULL REQUEST (Incorporate the modifications in our local repository to the main EOMYS repository)](https://github.com/TinaTabo/MoSQITo/wiki/MOSQITO-PROJECT-START-TUTORIAL#9-github-how-to-make-a-pull-request-incorporate-the-modifications-in-our-local-repository-to-the-main-eomys-repository)
 
 ## 1. ANACONDA ENVIRONMENT INSTALLATION
+1. Go on the [Anaconda's](https://www.anaconda.com/products/individual?modal=commercial) website to download the software.
+![Anaconda website](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/anaconda/installation-anaconda-1.png)
+
+2. When the download is complete, run the .exe file to start the installation of the environment.
+![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/anaconda/installation-anaconda-2.png)
+
+3. Perform the installation as shown in the following gif:
+![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/anaconda/installation-anaconda-3.gif)
+
+4. We have already installed the Anaconda environment! 
+We can see that we have installed some very useful tools such as Python, Jupyter Notebook and the pip package manager.
+![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/anaconda/installation-anaconda-4.png)
+![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/anaconda/installation-anaconda-5.png)
 
 ## 2. VIRTUAL STUDIO CODE INSTALLATION
 
