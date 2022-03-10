@@ -1,4 +1,4 @@
-![Cover](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/cover-page.png)
+![Cover](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/cover-page.png)
 # Welcome to the MoSQITo Getting Started Tutorial.  
 If you have decided to contribute to this project, in this tutorial you will find the steps to follow to get started and to solve some of the most common problems you may encounter.  
 
