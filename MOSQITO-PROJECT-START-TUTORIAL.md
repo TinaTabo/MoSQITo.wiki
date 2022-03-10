@@ -1,4 +1,7 @@
-![Cover](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/cover-page.png)
+<div>
+<img src="https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/cover-page.png" width="800" height="500"/>
+</div>
+
 # Welcome to the MoSQITo Getting Started Tutorial.  
 If you have decided to contribute to this project, in this tutorial you will find the steps to follow to get started and to solve some of the most common problems you may encounter.  
 
@@ -21,18 +24,26 @@ So, let's get started...
 
 ## 1. ANACONDA ENVIRONMENT INSTALLATION
 1. Go on the [Anaconda's](https://www.anaconda.com/products/individual?modal=commercial) website to download the software.
-![Anaconda website](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/anaconda/installation-anaconda-1.png)
+<div>
+<img src="https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/anaconda/installation-anaconda-1.png" width="800" height="500"/>
+</div>
 
 2. When the download is complete, run the .exe file to start the installation of the environment.
-![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/anaconda/installation-anaconda-2.png)
+<div>
+<img src="https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/anaconda/installation-anaconda-2.png" width="800" height="500"/>
+</div>
 
-3. Perform the installation as shown in the following gif:                                                                             
-![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/anaconda/installation-anaconda-3.gif)
+3. Perform the installation as shown in the following gif:
+<div>
+<img src="https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/anaconda/installation-anaconda-3.gif" width="800" height="500"/>
+</div>
 
 4. We have already installed the Anaconda environment! 
 We can see that we have installed some very useful tools such as Python, Jupyter Notebook and the pip package manager.
-![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/anaconda/installation-anaconda-4.png)
-![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/anaconda/installation-anaconda-5.png)
+<div>
+<img src="https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/anaconda/installation-anaconda-4.png" width="800" height="500"/>
+<img src="https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/anaconda/installation-anaconda-5.png" width="800" height="500"/>
+</div>
 
 ## 2. VIRTUAL STUDIO CODE INSTALLATION
 
