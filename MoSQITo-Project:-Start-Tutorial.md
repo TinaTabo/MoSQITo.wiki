@@ -5,7 +5,7 @@ If you have decided to contribute to this project, in this tutorial you will fin
 
 Each function, class or method developed in MoSQITo consists of its corresponding files to carry out its programming (in Python programming language), a test file (program to check the correct operation of the function, method or class developed), a tutorial of use in a Jupyter Notebook and in many cases a validation also in Jupyter Notebook. All this is accompanied by a documentation file with the relevant information of the new function, method or class developed.  
 
-To carry out the development of the above mentioned, in this tutorial you will find the instructions to prepare your computer with a suitable environment and the first steps on how to make a contribution to the MoSQITo project.  
+To carry out the development of the above mentioned, in this tutorial you will find the instructions to prepare your computer with a suitable environment and the first steps on how to make a contribution to the MoSQITo project. (The installation carried out as an example in this tutorial has been carried out on Windows 10)  
 
 So, let's get started...  
 
@@ -21,21 +21,36 @@ So, let's get started...
  * [9. GITHUB: HOW TO MAKE A PULL REQUEST (Incorporate the modifications in our local repository to the main EOMYS repository)](https://github.com/TinaTabo/MoSQITo/wiki/MOSQITO-PROJECT-START-TUTORIAL#9-github-how-to-make-a-pull-request-incorporate-the-modifications-in-our-local-repository-to-the-main-eomys-repository)
 
 ## 1. ANACONDA ENVIRONMENT INSTALLATION
-1. Go on the [Anaconda's](https://www.anaconda.com/products/individual?modal=commercial) website to download the software.
+1. Go on the [Anaconda's](https://www.anaconda.com/products/individual?modal=commercial) website to download the software.  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/anaconda/installation-anaconda-1.png)
 
-2. When the download is complete, run the .exe file to start the installation of the environment.
+2. When the download is complete, run the .exe file to start the installation of the environment.  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/anaconda/installation-anaconda-2.png)
 
-3. Perform the installation as shown in the following gif:
+3. Perform the installation as shown in the following gif:  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/anaconda/installation-anaconda-3.gif)
 
 4. We have already installed the Anaconda environment! 
-We can see that we have installed some very useful tools such as Python, Jupyter Notebook and the pip package manager.
-![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/anaconda/installation-anaconda-4.png)
+We can see that we have installed some very useful tools such as Python, Jupyter Notebook and the pip package manager.  
+![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/anaconda/installation-anaconda-4.png)  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/anaconda/installation-anaconda-5.png)
 
 ## 2. VIRTUAL STUDIO CODE INSTALLATION
+
+1. Go to the official website of the [Visual Studio Code](https://code.visualstudio.com/Download) software and download the version compatible with our operating system.  
+![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/vscode/installation-vscode-1.png)  
+
+2. Once the download is finished, we run the .exe file to start the installation.  
+![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/vscode/installation-vscode-2.png)  
+
+3. Perform the installation using the configuration that you can see in the following gif:  
+![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/vscode/installation-vscode-3.gif)  
+
+4. When the installation finishes, the program runs.  
+![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/vscode/installation-vscode-4.png)  
+
+5. Next we go to the plugin store, look for the plugin to develop code in Python language and install it. Now we can create Python programs with all the [advantages of VSCode](https://code.visualstudio.com/docs/editor/whyvscode#:~:text=With%20support%20for%20hundreds%20of,navigate%20your%20code%20with%20ease.)!  
+![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/vscode/installation-vscode-5.png)
 
 ## 3. GIT INSTALLATION
 
