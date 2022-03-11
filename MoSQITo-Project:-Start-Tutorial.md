@@ -10,17 +10,17 @@ To carry out the development of the above mentioned, in this tutorial you will f
 So, let's get started...  
 
 ## Contents 
- * [1. ANACONDA ENVIRONMENT INSTALLATION](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#1-anaconda-environment-installation)
- * [2. VIRTUAL STUDIO CODE INSTALLATION](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#2-virtual-studio-code-installation)
- * [3. GIT INSTALLATION](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#3-git-installation)
- * [4. INSTALLATION OF THE MOSQITO LIBRARY](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#4-installation-of-the-mosqito-library)
- * [5. GITHUB: FORK EOMYS MOSQITO REPOSITORY](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#5-github-fork-eomys-mosqito-repository)
- * [6. GITHUB: CLONED THE REPOSITORY USING VISUAL STUDIO CODE](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#6-github-cloned-the-repository-using-visual-studio-code)
- * [7. LOCAL REPOSITORY SYNCHRONIZATION WITH GITHUB](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#7-local-repository-synchronization-with-github)
- * [8. GITHUB: HOW TO DO A MERGE (Synchronize changes in EOMYS main repository with our local repository)](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#8-github-how-to-do-a-merge-synchronize-changes-in-eomys-main-repository-with-our-local-repository)
- * [9. GITHUB: HOW TO MAKE A PULL REQUEST (Incorporate the modifications in our local repository to the main EOMYS repository)](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#9-github-how-to-make-a-pull-request-incorporate-the-modifications-in-our-local-repository-to-the-main-eomys-repository)
+ * [1. Anaconda Enviroment Installation](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#1-anaconda-environment-installation)
+ * [2. Visual Studio Code Installation](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#2-visual-studio-code-installation)
+ * [3. Git Installation](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#3-git-installation)
+ * [4. Installation of the MoSQITo Library](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#4-installation-of-the-mosqito-library)
+ * [5. Github: Fork EOMYS MoSQITo Repository](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#5-github-fork-eomys-mosqito-repository)
+ * [6. Github: Cloned the Repository using Visual Studio Code](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#6-github-cloned-the-repository-using-visual-studio-code)
+ * [7. Local Repository Synchronization with Github](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#7-local-repository-synchronization-with-github)
+ * [8. Github: How To Do a Merge (Synchronize changes in EOMYS main repository with our local repository)](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#8-github-how-to-do-a-merge-synchronize-changes-in-eomys-main-repository-with-our-local-repository)
+ * [9. Github: How To Make a Pull Request (Incorporate the modifications in our local repository to the main EOMYS repository)](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#9-github-how-to-make-a-pull-request-incorporate-the-modifications-in-our-local-repository-to-the-main-eomys-repository)
 
-## 1. ANACONDA ENVIRONMENT INSTALLATION
+## 1. Anaconda Enviroment Installation
 1. Go on the [Anaconda's](https://www.anaconda.com/products/individual?modal=commercial) website to download the software.  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/anaconda/installation-anaconda-1.png)
 
@@ -36,7 +36,7 @@ We can see that we have installed some very useful tools such as Python, Jupyter
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/anaconda/installation-anaconda-4.png)  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/anaconda/installation-anaconda-5.png)
 
-## 2. VIRTUAL STUDIO CODE INSTALLATION
+## 2. Visual Studio Code Installation
 
 1. Go to the official website of the [Visual Studio Code](https://code.visualstudio.com/Download) software and download the version compatible with our operating system.  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/vscode/installation-vscode-1.png)  
@@ -54,7 +54,7 @@ We can see that we have installed some very useful tools such as Python, Jupyter
 5. Next we go to the plugin store, look for the plugin to develop code in Python language and install it. Now we can create Python programs with all the [advantages of VSCode](https://code.visualstudio.com/docs/editor/whyvscode#:~:text=With%20support%20for%20hundreds%20of,navigate%20your%20code%20with%20ease.)!  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/vscode/installation-vscode-5.png)
 
-## 3. GIT INSTALLATION
+## 3. Git Installation
 
 In order to synchronize our local repository with the repository hosted on Github, it's necessary to install the 'GIT' package. This package allows you to use a terminal or compatible program (e.g. Tortoise, VSCode) to sync repositories.  
 
@@ -65,7 +65,7 @@ In order to synchronize our local repository with the repository hosted on Githu
   
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/git/installation-git-2.gif)
 
-## 4. INSTALLATION OF THE MOSQITO LIBRARY
+## 4. Installation of the MoSQITo Library
 
 To install the MoSQITo library and thus be able to use its functions, classes and methods in the development of our codes, you must follow these steps:  
 
@@ -78,12 +78,12 @@ To install the MoSQITo library and thus be able to use its functions, classes an
 In the following image you can see the complete installation process:  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/mosqito/installation-mosqito.png)  
 
-## 5. GITHUB: FORK EOMYS MOSQITO REPOSITORY
+## 5. Github: Fork EOMYS MoSQITo Repository
 
-## 6. GITHUB: CLONED THE REPOSITORY USING VISUAL STUDIO CODE
+## 6. Github: Cloned the Repository using Visual Studio Code
 
-## 7. LOCAL REPOSITORY SYNCHRONIZATION WITH GITHUB
+## 7. Local Repository Synchronization with Github
 
-## 8. GITHUB: HOW TO DO A MERGE (Synchronize changes in EOMYS main repository with our local repository)
+## 8. Github: How To Do a Merge (Synchronize changes in EOMYS main repository with our local repository)
 
-## 9. GITHUB: HOW TO MAKE A PULL REQUEST (Incorporate the modifications in our local repository to the main EOMYS repository)
+## 9. Github: How To Make a Pull Request (Incorporate the modifications in our local repository to the main EOMYS repository)
