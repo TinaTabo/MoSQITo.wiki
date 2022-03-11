@@ -54,6 +54,14 @@ We can see that we have installed some very useful tools such as Python, Jupyter
 
 ## 3. GIT INSTALLATION
 
+In order to synchronize our local repository with the repository hosted on Github, it's necessary to install the 'GIT' package. This package allows you to use a terminal or compatible program (e.g. Tortoise, VSCode) to sync repositories.  
+
+1. We go to the [Git](https://git-scm.com/downloads) website and download the version compatible with our operating system.  
+![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/git/installation-git-1.png)  
+
+2. Below you can see the configuration used to perform the installation:  
+![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/git/installation-git-2.gif)
+
 ## 4. INSTALLATION OF THE MOSQITO LIBRARY
 
 ## 5. GITHUB: FORK EOMYS MOSQITO REPOSITORY
