@@ -45,6 +45,7 @@ We can see that we have installed some very useful tools such as Python, Jupyter
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/vscode/installation-vscode-2.png)  
 
 3. Perform the installation using the configuration that you can see in the following gif:  
+  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/vscode/installation-vscode-3.gif)  
 
 4. When the installation finishes, the program runs.  
@@ -61,9 +62,21 @@ In order to synchronize our local repository with the repository hosted on Githu
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/git/installation-git-1.png)  
 
 2. Below you can see the configuration used to perform the installation:  
+  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/git/installation-git-2.gif)
 
 ## 4. INSTALLATION OF THE MOSQITO LIBRARY
+
+To install the MoSQITo library and thus be able to use its functions, classes and methods in the development of our codes, you must follow these steps:  
+
+1. Open a Terminal ("cmd" in Windows).  
+
+2. We activate the Anaconda environment (our development environment in this example) by running the command: `conda activate`.  
+
+3. To install the MoSQITo library we will use the 'pip' package management system (installed in the Anaconda environment) by executing the command: `pip install mosqito`.  
+
+In the following image you can see the complete installation process:  
+![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/mosqito/installation-mosqito.png)  
 
 ## 5. GITHUB: FORK EOMYS MOSQITO REPOSITORY
 
