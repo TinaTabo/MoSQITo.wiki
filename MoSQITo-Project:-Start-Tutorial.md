@@ -5,7 +5,7 @@ If you have decided to contribute to this project, in this tutorial you will fin
 
 Each function, class or method developed in MoSQITo consists of its corresponding files to carry out its programming (in Python programming language), a test file (program to check the correct operation of the function, method or class developed), a tutorial of use in a Jupyter Notebook and in many cases a validation also in Jupyter Notebook. All this is accompanied by a documentation file with the relevant information of the new function, method or class developed.  
 
-To carry out the development of the above mentioned, in this tutorial you will find the instructions to prepare your computer with a suitable environment and the first steps on how to make a contribution to the MoSQITo project. (The installation carried out as an example in this tutorial has been carried out on Windows 10)  
+To carry out the development of the above mentioned, in this tutorial you will find the instructions to prepare your computer with a suitable environment and the first steps on how to make a contribution to the MoSQITo project. (The installation carried out as an example in this tutorial has been carried out on Windows 10 and using Visual Studio Code software for handling Git.)  
 
 So, let's get started...  
 
@@ -95,9 +95,31 @@ To create this copy, we must make a "Fork" of the repository, following these st
 
 ## 6. Github: Cloned the Repository using Visual Studio Code
 
+We already have a copy of the MoSQITo repository in our personal Github account. Now we need to create a local copy (on our pc) of said repository to be able to make the modifications and tests.  
 
+1. In the MoSQITo repository located in our personal Github account, we click on the "Code" button. This will open a small window where we will find several options to make a "clone". We must locate the url of our repository in the "HTTPS" tab and click on the copy button.  
+![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-clone/github-clone-1.png)  
+
+2. We open VSCode and look for the "command palette".  
+![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-clone/github-clone-2.png)  
+
+3. Once the command palette is open, we write the word "clone" and select the first option that appears in the drop-down list.  
+![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-clone/github-clone-3.png)  
+
+4. Next we select the option "Clone from Github".  
+![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-clone/github-clone-4.png)  
+
+5. We paste the url of our repository (copied in step 1) and hit "Enter". Then we choose where we want to save the local copy of the repository on our PC and the download begins.  
+![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-clone/github-clone-5.png)  
+![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-clone/github-clone-6.png)  
+![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-clone/github-clone-7.png)  
+
+6. When the download finishes, VSCode gives us the option to add the repository to your workspace. We accept and we can see the repository like this:  
+![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-clone/github-clone-8.png)
 
 ## 7. Local Repository Synchronization with Github
+
+
 
 ## 8. Github: How To Do a Merge (Synchronize changes in EOMYS main repository with our local repository)
 
