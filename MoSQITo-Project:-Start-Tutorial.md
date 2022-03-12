@@ -80,7 +80,22 @@ In the following image you can see the complete installation process:
 
 ## 5. Github: Fork EOMYS MoSQITo Repository
 
+To contribute to the MoSQITo project, we need to create a copy of the original repository in our personal Github account. This copy is where we will do the modifications and tests before incorporating our contribution to the original repository.  
+To create this copy, we must make a "Fork" of the repository, following these steps:  
+
+1. Go to the original MoSQITo repository, located on the EOMYS ENGINEERING Github.  
+![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-fork/github-fork-1.png)  
+
+2. Within the MoSQITo repository, we locate the "Fork" button and click on it.  
+![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-fork/github-fork-2.png)  
+
+3. We see that a copy of the MoSQITo repository has been created in our personal Github account.  
+![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-fork/github-fork-3.png)  
+
+
 ## 6. Github: Cloned the Repository using Visual Studio Code
+
+
 
 ## 7. Local Repository Synchronization with Github
 
