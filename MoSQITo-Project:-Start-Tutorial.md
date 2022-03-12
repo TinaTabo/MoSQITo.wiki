@@ -185,9 +185,13 @@ To do a "Merge" there are two methods. Let's see an example for each:
 
    6. The Merge has been a success. We see that the repository is up to date with the original.  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-merge/github-merge-2-7.png)  
-![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-merge/github-merge-2-8.png)
+![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-merge/github-merge-2-8.png)  
+
+NOTE: In order for the MoSQITo library installed on your PC to work with the new updates, you will need to reinstall it. To do this, repeat the instructions in section 4 of this Tutorial.  
 
 ## 9. Github: How To Make a Pull Request (Incorporate the modifications in our local repository to the main EOMYS repository)
+
+![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/coming-soon.png)
 
 ## Authors
 - [Cristina Taboada Mayo](https://github.com/TinaTabo)
