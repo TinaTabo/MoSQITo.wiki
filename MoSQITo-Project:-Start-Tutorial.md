@@ -38,7 +38,7 @@ We can see that we have installed some very useful tools such as Python, Jupyter
 
 ## 2. Visual Studio Code Installation
 
-1. Go to the official website of the [Visual Studio Code] (https://code.visualstudio.com/Download) software and download the version compatible with our operating system.  
+1. Go to the official website of the [Visual Studio Code](https://code.visualstudio.com/Download) software and download the version compatible with our operating system.  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/vscode/installation-vscode-1.png)  
 
 2. After the download completes, run the .exe file to start the installation.  
