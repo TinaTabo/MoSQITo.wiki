@@ -51,7 +51,7 @@ We can see that we have installed some very useful tools such as Python, Jupyter
 4. When the installation finishes, the program is executed.  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/vscode/installation-vscode-4.png)  
 
-5. Next we go to the plugin store, look for the plugin to develop code in Python language and install it. Now we can create Python programs with all the [advantages of VSCode] (https://code.visualstudio.com/docs/editor/whyvscode#:~:text=With%20support%20for%20hundreds%20of,navigate%20your%20code%20with%20ease.)!  
+5. Next we go to the plugin store, look for the plugin to develop code in Python language and install it. Now we can create Python programs with all the [advantages of VSCode](https://code.visualstudio.com/docs/editor/whyvscode#:~:text=With%20support%20for%20hundreds%20of,navigate%20your%20code%20with%20ease.)!  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/vscode/installation-vscode-5.png)
 
 ## 3. Git Installation
