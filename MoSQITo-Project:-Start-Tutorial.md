@@ -18,7 +18,7 @@ So, let's get started!...
  * [6. GitHub: Cloned the Repository using Visual Studio Code](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#6-github-cloned-the-repository-using-visual-studio-code)
  * [7. Local Repository Synchronization with GitHub](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#7-local-repository-synchronization-with-github)
  * [8. GitHub: How to Do a Merge (Synchronize changes in EOMYS main repository with our local repository)](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#8-github-how-to-do-a-merge-synchronize-changes-in-eomys-main-repository-with-our-local-repository)
- * [9. GitHub: How to Make a Pull Request (Incorporate the modifications in our local repository to the main EOMYS repository)] (https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#9-github-how-to-make-a-pull-request-incorporate-the-modifications-in-our-local-repository-to-the-main-eomys-repository)
+ * [9. GitHub: How to Make a Pull Request (Incorporate the modifications in our local repository to the main EOMYS repository)](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#9-github-how-to-make-a-pull-request-incorporate-the-modifications-in-our-local-repository-to-the-main-eomys-repository)
 
 ## 1. Anaconda Environment Installation
 1. Go on the [Anaconda's](https://www.anaconda.com/products/individual?modal=commercial) website to download the software.  
