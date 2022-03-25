@@ -22,11 +22,12 @@ So, let's get started!...
 
 ## 1. Installation of Anaconda Environment
 1. Go to the [Anaconda's](https://www.anaconda.com/products/individual?modal=commercial) website to download the software.  
-![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/anaconda/installation-anaconda-1.png)
+![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/anaconda/installation-anaconda-1.png)  
+          Figure 1: Anaconda's website.
 
 2. After the download, run the .exe file to start the installation of the environment.  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/anaconda/installation-anaconda-2.png)  
-Figure 1: Anaconda's website.
+          Figure 2: Anaconda's download.
 
 3. Follow the installation as shown in the following gif:  
   
