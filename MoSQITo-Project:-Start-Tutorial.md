@@ -25,7 +25,8 @@ So, let's get started!...
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/anaconda/installation-anaconda-1.png)
 
 2. After the download, run the .exe file to start the installation of the environment.  
-![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/anaconda/installation-anaconda-2.png)
+![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/anaconda/installation-anaconda-2.png)  
+Figure 1: Anaconda's website.
 
 3. Follow the installation as shown in the following gif:  
   
