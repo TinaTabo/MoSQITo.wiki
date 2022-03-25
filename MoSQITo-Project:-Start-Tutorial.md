@@ -37,7 +37,7 @@ Figure 3: Installation steps of Anaconda.
 4. We have already successfully installed the Anaconda environment! 
 You can check that we have installed some very useful tools such as Python, Jupyter Notebook and the pip package manager.  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/anaconda/installation-anaconda-4.png)  
-Figure 4: Anaconda Navigatos.  
+Figure 4: Anaconda Navigator.  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/anaconda/installation-anaconda-5.png)  
 Figure 5: Python and Pip intalled versions.
 
@@ -70,10 +70,12 @@ To synchronize our local repository with the repository hosted on GitHub, it's n
 
 1. Go to the [Git](https://git-scm.com/downloads) website and download the compatible version with our operating system.  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/git/installation-git-1.png)  
+Figure 11: Git's website.
 
 2. Below, you can see the used configuration to continue with installation:  
   
-![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/git/installation-git-2.gif)
+![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/git/installation-git-2.gif)  
+Figure 12: Installation steps of Git.
 
 ## 4. Installation of the MOSQITO Library
 
@@ -85,8 +87,9 @@ To synchronize our local repository with the repository hosted on GitHub, it's n
 
 3. To install the MOSQITO library use the 'pip' package management system (installed in the Anaconda environment) by executing the command: `pip install mosqito`.  
 
-In the following image you can see the complete installation process:  
+In the Figure 13 you can see the complete installation process:  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/mosqito/installation-mosqito.png)  
+Figure 13: Terminal with the execution of MOSQITO installation commands.
 
 ## 5. GitHub: Fork EOMYS MOSQITO Repository
 
@@ -95,12 +98,15 @@ To create this copy, you must make a "Fork" of the repository, following these s
 
 1. Go to the original MOSQITO repository, which can be found in the GitHub of EOMYS ENGINEERING.  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-fork/github-fork-1.png)  
+Figure 14: EOMYS ENGINEERING GitHub.
 
 2. Within the MOSQITO repository, click on the "Fork" button.  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-fork/github-fork-2.png)  
+Figure 15: MOSQITO repository in EOMYS ENGINEERING GitHub.
 
 3. You can check that a copy of the MOSQITO repository has been created in your personal GitHub account.  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-fork/github-fork-3.png)  
+Figure 16: MOSQITO repository in your personal repository.
 
 
 ## 6. GitHub: Cloned the Repository using Visual Studio Code
