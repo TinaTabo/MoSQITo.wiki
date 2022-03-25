@@ -1,4 +1,4 @@
-![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/cover-page.png)
+![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/cover-page.png){#fig:foto de inicio de la wiki para probar!!}
 
 # Welcome to The quick-start tutorial of MOSQITO  
 If you have decided to contribute to this project, in this tutorial you will find the steps to follow to get started and to solve some of the most common problems you may encounter.  
