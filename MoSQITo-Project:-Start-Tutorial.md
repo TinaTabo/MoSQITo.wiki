@@ -16,7 +16,7 @@ So, let's get started!...
  * [4. Installation of the MoSQITo Library](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#4-installation-of-the-mosqito-library)
  * [5. GitHub: Fork EOMYS MoSQITo Repository](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#5-github-fork-eomys-mosqito-repository)
  * [6. GitHub: Cloned the Repository using Visual Studio Code](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#6-github-cloned-the-repository-using-visual-studio-code)
- * [7. Local Repository Synchronization with GitHub](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#7-local-repository-synchronization-with-github)
+ * [7. Synchronization of the Local Repository with GitHub](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#7-local-repository-synchronization-with-github)
  * [8. GitHub: How to Do a Merge (Synchronize changes in EOMYS main repository with our local repository)](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#8-github-how-to-do-a-merge-synchronize-changes-in-eomys-main-repository-with-our-local-repository)
  * [9. GitHub: How to Make a Pull Request (Incorporate the modifications in our local repository to the main EOMYS repository)](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#9-github-how-to-make-a-pull-request-incorporate-the-modifications-in-our-local-repository-to-the-main-eomys-repository)
 
@@ -95,29 +95,29 @@ To create this copy, you must make a "Fork" of the repository, following these s
 
 ## 6. GitHub: Cloned the Repository using Visual Studio Code
 
-We already have a copy of the MoSQITo repository in our personal GitHub account. Now we need to create a local copy (on our pc) of said repository to be able to make the modifications and tests.  
+You already have a copy of the MOSQITO repository in Your personal GitHub account. Now, you need to create a local copy (in your pc) of the repository to be able to make the modifications and tests.  
 
-1. In the MoSQITo repository found in our personal GitHub account, we click on the "Code" button. This will open a small window where we will find multiple options to make a "clone". We must find the URL of our repository in the "HTTPS" tab and click on the copy button.  
+1. In the MOSQITO repository, which is hosted in your personal GitHub account, click on the "Code" button. This will open a small window where you will find several options to make a "clone". You must find the URL of your repository in the "HTTPS" tab and click on the copy button.  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-clone/github-clone-1.png)  
 
-2. We open VSCode and look for the "command palette".  
+2. Open VSCode and look for the "command palette".  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-clone/github-clone-2.png)  
 
-3. Once the command palette is open, we write the word "clone" and select the first option that appears in the drop-down list.  
+3. Once the command palette is open, write the word "clone" and select the first option that appears in the drop-down list.  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-clone/github-clone-3.png)  
 
-4. Next we select the option "Clone from GitHub".  
+4. Next, select the option "Clone from GitHub".  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-clone/github-clone-4.png)  
 
-5. We paste the URL of our repository (copied in step 1) and hit "Enter". Then we choose where we want to save the local copy of the repository on our PC and the download begins.  
+5. Paste the URL of your repository (copied in step 1) and click "Enter". Then, choose the path to save the local copy of the repository on your PC, and the download would begin.  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-clone/github-clone-5.png)  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-clone/github-clone-6.png)  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-clone/github-clone-7.png)  
 
-6. When the download finishes, VSCode gives us the possibility to add the repository to your workspace. We accept and we can see the repository like this:  
+6. When the download is done, VSCode gives you the possibility to add the repository to your workspace. Accept and the repository becomes like this:  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-clone/github-clone-8.png)
 
-## 7. Local Repository Synchronization with GitHub
+## 7. Synchronization of the Local Repository with GitHub
 
 At this point, we should have a copy of the MoSQITo repository in our personal GitHub and another locally, as well as a suitable development environment installed on our PC.
 The next step is to set up synchronization between GitHub and VSCode to manage changes between the local repository and the one hosted on GitHub.  
