@@ -148,32 +148,43 @@ The next step is to set up synchronization between GitHub and VSCode to manage c
 
 1. In VSCode, create a test file (it may have a comment, a short code, or whatever you want!) and you are going to add it into your GitHub repository by making a first "commit".  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-vscode-sinc/vscode-github-sinc-1.png)  
+Figure 25: VSCode interface: new file.
 
-2. Go to the "Source Control" tab, which is in the left vertical bar, and see that VSCode detects that there is a new file in the local repository. This file may be added to the GitHub repository. To add these changes, click on "+". Next, give a title to the commit that will incorporate the new changes to the GitHub repository. Confirm the changes as shown in the image.  
+2. Go to the "Source Control" tab, which is in the left vertical bar, and see that VSCode detects that there is a new file in the local repository. This file may be added to the GitHub repository. To add these changes, click on "+". Next, give a title to the commit that will incorporate the new changes to the GitHub repository. Confirm the changes as shown in the Figure 26 and Figure 27.  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-vscode-sinc/vscode-github-sinc-2.png)  
+Figure 26: VSCode interface: To add the changes, click on "+".
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-vscode-sinc/vscode-github-sinc-3.png)  
+Figure 27: VSCode interface: Give a title to the commit.
 
 3. It is necessary to configure Git by setting up the data of our personal GitHub account, as it was the first time. For this reason, a warning window appears, click on "Open Git Log".  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-vscode-sinc/vscode-github-sinc-4.png)  
+Figure 28: VSCode interface: Warning window (click on "Open Git Log")
 
 4. In the "OUTPUT" tab, find the commands that you must execute in a terminal to configure Git.  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-vscode-sinc/vscode-github-sinc-5.png)  
+Figure 29: VSCode interface: OUTPUT tab.
 
-5. Open a new terminal as shown in the image.  
+5. Open a new terminal as shown in the Figure 30.  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-vscode-sinc/vscode-github-sinc-6.png)  
+Figure 30: VSCode interface: Open new terminal.
 
 6. Once the new terminal is open, execute the commands. (The GitHub account details shown in this tutorial are not real, they are just an example)  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-vscode-sinc/vscode-github-sinc-7.png)  
+Figure 31: VSCode interface: Git commands.
 
 7. Git configuration is done. Now, you can see that in the "Source Control" tab there is a commit ready to be synchronized. Click on "Sync Changes". You need to authorize from GitHub for Git to update our remote repository because this is the first time. Click on the "Sing in with your browser" button, in the "Sync Changes" window.  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-vscode-sinc/vscode-github-sinc-8.png)  
+Figure 32: VSCode interface: "Sync Changes" window.
 
 8. The browser opens, and you must authorize the use of Git in GitHub.  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-vscode-sinc/vscode-github-sinc-9.png)  
+Figure 33: GitHub website.
 
 9. Once the permissions are granted, you can see that your first commit was successful. The configuration has been done correctly and for the next commits, it will not be necessary to repeat this whole process.  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-vscode-sinc/vscode-github-sinc-10.png)  
+Figure 34: Authorization successful.
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-vscode-sinc/vscode-github-sinc-11.png)  
+Figure 35: First commit successful.
 
 
 ## 8. GitHub: How to Do a Merge (Synchronize changes in EOMYS main repository with your local repository)
@@ -184,32 +195,42 @@ To do a "Merge", there are two methods. Let's see an example for each one:
 - Method 1
    1. In the GitHub platform, open your MOSQITO repository and find the "Fetch upstream" button. Click on it and a small window opens with a message regarding the update of your repository with 29 new commits (in this example), which have been added into the original EOMYS ENGINEERING repository. Then, click on the "Fetch and Merge" button.  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-merge/github-merge-1-1.png)  
+Figure 36: Personal MOSQITO repository.
 
    2. The merge has been done successfully and your repository is up to date with the original.  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-merge/github-merge-1-2.png)  
+Figure 37: Merge successful.
 
 - Method 2
    1. Check the 29 new commits in the original repository that have not yet been checked into your repository. In this case, go to the "Pull request" tab.  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-merge/github-merge-2-1.png)  
+Figure 38: Personal MOSQITO repository.
 
    2. Click on the "New pull request" button.  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-merge/github-merge-2-2.png)  
+Figure 39: "New pull request" button.
 
    3. Include a title for the new merge, verify that the synchronization is performed from the EOMYS MOSQITO repository to your personal repository, and click on "Create pull request".  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-merge/github-merge-2-3.png)  
+Figure 40: Create pull request.
 
    4. See that the merge has been created correctly but has not yet been executed. Its status is "open".  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-merge/github-merge-2-4.png)  
+Figure 41: Merge created correctly.
 
    5. Scroll to the end of the web page and, there, consider two options:
       - Option 1: Use the "Merge pull request" button. Click and the merge will be completed.
       - Option 2: Do not use the "Merge pull request" button, and merge manually using a terminal. To do this, click on the "view command line instructions" option. A list is displayed with the commands that you must execute to perform the merge. See the process in the following images:  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-merge/github-merge-2-5.png)  
+Figure 42: Merge options.
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-merge/github-merge-2-6.gif)  
+Figure 43: Execution of merge commands.
 
    6. The Merge has been a success. See that the repository is up to date with the original.  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-merge/github-merge-2-7.png)  
+Figure 44: Merge successful.
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-merge/github-merge-2-8.png)  
+Figure 45: Merge complete.
 
 NOTE: To install the MOSQITO library in your PC with the new updates, you need to re-install it. To do this, repeat the steps in Section 4.  
 
