@@ -79,7 +79,7 @@ Figure 12: Installation steps of Git.
 
 ## 4. Installation of the MOSQITO Library
 
- You must follow these steps to install the MOSQITO library and use its functions, classes and methods in the development of your codes::  
+ You must follow these steps to install the MOSQITO library and use its functions, classes and methods in the development of your code:  
 
 1. Open a Terminal (i.e."cmd" in Windows).  
 
@@ -115,23 +115,31 @@ You already have a copy of the MOSQITO repository in Your personal GitHub accoun
 
 1. In the MOSQITO repository, which is hosted in your personal GitHub account, click on the "Code" button. This will open a small window where you will find several options to make a "clone". You must find the URL of your repository in the "HTTPS" tab and click on the copy button.  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-clone/github-clone-1.png)  
+Figure 17: MOSQITO repository in your personal GitHub.
 
 2. Open VSCode and look for the "command palette".  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-clone/github-clone-2.png)  
+Figure 18: VSCode interface: look for the "command palette".
 
 3. Once the command palette is open, write the word "clone" and select the first option that appears in the drop-down list.  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-clone/github-clone-3.png)  
+Figure 19: VSCode interface: write the word "clone" and select the first option.
 
 4. Next, select the option "Clone from GitHub".  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-clone/github-clone-4.png)  
+Figure 20: VSCode interface: select the option "Clone from GitHub".
 
 5. Paste the URL of your repository (copied in step 1) and click "Enter". Then, choose the path to save the local copy of the repository on your PC, and the download would begin.  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-clone/github-clone-5.png)  
+Figure 21: VSCode interface: Paste the URL of your repository.
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-clone/github-clone-6.png)  
+Figure 22: VSCode interface: choose the path to save the local copy of the repository on your PC.
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-clone/github-clone-7.png)  
+Figure 23: VSCode interface: the download would begin.
 
-6. When the download is done, VSCode gives you the possibility to add the repository to your workspace. Accept and the repository becomes like this:  
-![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-clone/github-clone-8.png)
+6. When the download is done, VSCode gives you the possibility to add the repository to your workspace. Accept and the repository becomes like you can see at Figure 24:  
+![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-clone/github-clone-8.png)  
+Figure 24: VSCode interface: local MOSQITO repository.
 
 ## 7. Synchronization of the Local Repository with GitHub
 
