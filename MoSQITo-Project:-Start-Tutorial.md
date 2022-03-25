@@ -10,7 +10,7 @@ In this tutorial you will find the instructions to prepare your computer with a 
 So, let's get started!...  
 
 ## Contents 
- * [1. InstallationAnaconda Environment](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#1-anaconda-environment-installation)
+ * [1. Installation of Anaconda Environment](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#1-anaconda-environment-installation)
  * [2. Installation of Visual Studio Code](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#2-visual-studio-code-installation)
  * [3. Installation of Git](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#3-git-installation)
  * [4. Installation of the MoSQITo Library](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#4-installation-of-the-mosqito-library)
@@ -65,31 +65,31 @@ To synchronize our local repository with the repository hosted on GitHub, it's n
   
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/git/installation-git-2.gif)
 
-## 4. Installation of the MoSQITo Library
+## 4. Installation of the MOSQITO Library
 
-To install the MoSQITo library and thus be able to use its functions, classes and methods in the development of our codes, you must follow these steps:  
+ You must follow these steps to install the MOSQITO library and use its functions, classes and methods in the development of your codes::  
 
-1. Open a Terminal ("cmd" in Windows).  
+1. Open a Terminal (i.e."cmd" in Windows).  
 
 2. Activate Anaconda environment (our development environment in this example) by running the command: `conda activate`.  
 
-3. To install the MoSQITo library we will use the 'pip' package management system (installed in the Anaconda environment) by executing the command: `pip install mosqito`.  
+3. To install the MOSQITO library use the 'pip' package management system (installed in the Anaconda environment) by executing the command: `pip install mosqito`.  
 
 In the following image you can see the complete installation process:  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/mosqito/installation-mosqito.png)  
 
-## 5. GitHub: Fork EOMYS MoSQITo Repository
+## 5. GitHub: Fork EOMYS MOSQITO Repository
 
-To contribute to the MoSQITo project, we need to create a copy of the original repository in our personal GitHub account. This copy is where we will do the modifications and tests before incorporating our contribution to the original repository.  
-To create this copy, we must make a "Fork" of the repository, following these steps:  
+To contribute to the MOSQITO project, you need to create a copy of the original repository in your personal GitHub account. This copy is where you will do the modifications and tests before contributing to the original repository.  
+To create this copy, you must make a "Fork" of the repository, following these steps:  
 
-1. Go to the original MoSQITo repository, found on the EOMYS ENGINEERING GitHub.  
+1. Go to the original MOSQITO repository, which can be found in the GitHub of EOMYS ENGINEERING.  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-fork/github-fork-1.png)  
 
-2. Within the MoSQITo repository, we find the "Fork" button and click on it.  
+2. Within the MOSQITO repository, click on the "Fork" button.  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-fork/github-fork-2.png)  
 
-3. We see that a copy of the MoSQITo repository has been created in our personal GitHub account.  
+3. You can check that a copy of the MOSQITO repository has been created in your personal GitHub account.  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-fork/github-fork-3.png)  
 
 
