@@ -1,4 +1,4 @@
-![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/cover-page.png){#fig:foto de inicio de la wiki para probar!!}
+![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/cover-page.png)
 
 # Welcome to The quick-start tutorial of MOSQITO  
 If you have decided to contribute to this project, in this tutorial you will find the steps to follow to get started and to solve some of the most common problems you may encounter.  
@@ -10,14 +10,14 @@ In this tutorial you will find the instructions to prepare your computer with a 
 So, let's get started!...  
 
 ## Contents 
- * [1. Installation of Anaconda Environment](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#1-anaconda-environment-installation)
- * [2. Installation of Visual Studio Code](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#2-visual-studio-code-installation)
- * [3. Installation of Git](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#3-git-installation)
+ * [1. Installation of Anaconda Environment](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#1-installation-of-anaconda-environment)
+ * [2. Installation of Visual Studio Code](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#2-installation-of-visual-studio-code)
+ * [3. Installation of Git](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#3-installation-of-git)
  * [4. Installation of the MoSQITo Library](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#4-installation-of-the-mosqito-library)
  * [5. GitHub: Fork EOMYS MoSQITo Repository](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#5-github-fork-eomys-mosqito-repository)
  * [6. GitHub: Cloned the Repository using Visual Studio Code](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#6-github-cloned-the-repository-using-visual-studio-code)
- * [7. Synchronization of the Local Repository with GitHub](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#7-local-repository-synchronization-with-github)
- * [8. GitHub: How to Do a Merge (Synchronize changes in EOMYS main repository with your local repository)](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#8-github-how-to-do-a-merge-synchronize-changes-in-eomys-main-repository-with-our-local-repository)
+ * [7. Synchronization of the Local Repository with GitHub](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#7-synchronization-of-the-local-repository-with-github)
+ * [8. GitHub: How to Do a Merge (Synchronize changes in EOMYS main repository with your local repository)](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#8-github-how-to-do-a-merge-synchronize-changes-in-eomys-main-repository-with-your-local-repository)
  * [9. GitHub: How to Make a Pull Request (Incorporate the modifications in your local repository to the main EOMYS repository)](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#9-github-how-to-make-a-pull-request-incorporate-the-modifications-in-our-local-repository-to-the-main-eomys-repository)
 
 ## 1. Installation of Anaconda Environment
