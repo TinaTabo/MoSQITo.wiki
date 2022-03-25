@@ -1,18 +1,18 @@
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/cover-page.png)
 
-# Welcome to the MoSQITo Start Tutorial.  
+# Welcome to The quick-start tutorial of MOSQITO  
 If you have decided to contribute to this project, in this tutorial you will find the steps to follow to get started and to solve some of the most common problems you may encounter.  
 
-Each function, class or method developed in MoSQITo consists of its corresponding files to conduct its programming (in Python programming language), a test file (program to check the correct operation of the function, method or class developed), a tutorial of use in a Jupyter Notebook and in many cases a validation also in Jupyter Notebook. All this is accompanied by a documentation file with the relevant information of the new function, method or class developed.  
+Every function, class or method , which is developed in MOSQITO, consists of its code (in Python programming language), a test file (a program to check the correct operation of the developed function, method or class developed), a tutorial of use and, in many cases, a validation, both in Jupyter Notebook. All this is accompanied by a documentation file with the relevant information of the new function, method or class.  
 
-To conduct the development of the above mentioned, in this tutorial you will find the instructions to prepare your computer with a suitable environment and the first steps on how to contribute to the MoSQITo project. (The installation conducted as an example in this tutorial has been conducted on Windows 10 and using Visual Studio Code software for handling Git.)  
+In this tutorial you will find the instructions to prepare your computer with a suitable environment and the first steps to contribute to the MOSQITO project. (The example installation in this tutorial was performed on Windows 10 and using Visual Studio Code software for handling Git.)  
 
 So, let's get started!...  
 
 ## Contents 
- * [1. Anaconda Environment Installation](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#1-anaconda-environment-installation)
- * [2. Visual Studio Code Installation](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#2-visual-studio-code-installation)
- * [3. Git Installation](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#3-git-installation)
+ * [1. InstallationAnaconda Environment](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#1-anaconda-environment-installation)
+ * [2. Installation of Visual Studio Code](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#2-visual-studio-code-installation)
+ * [3. Installation of Git](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#3-git-installation)
  * [4. Installation of the MoSQITo Library](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#4-installation-of-the-mosqito-library)
  * [5. GitHub: Fork EOMYS MoSQITo Repository](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#5-github-fork-eomys-mosqito-repository)
  * [6. GitHub: Cloned the Repository using Visual Studio Code](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#6-github-cloned-the-repository-using-visual-studio-code)
@@ -20,23 +20,23 @@ So, let's get started!...
  * [8. GitHub: How to Do a Merge (Synchronize changes in EOMYS main repository with our local repository)](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#8-github-how-to-do-a-merge-synchronize-changes-in-eomys-main-repository-with-our-local-repository)
  * [9. GitHub: How to Make a Pull Request (Incorporate the modifications in our local repository to the main EOMYS repository)](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#9-github-how-to-make-a-pull-request-incorporate-the-modifications-in-our-local-repository-to-the-main-eomys-repository)
 
-## 1. Anaconda Environment Installation
-1. Go on the [Anaconda's](https://www.anaconda.com/products/individual?modal=commercial) website to download the software.  
+## 1. Installation of Anaconda Environment
+1. Go to the [Anaconda's](https://www.anaconda.com/products/individual?modal=commercial) website to download the software.  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/anaconda/installation-anaconda-1.png)
 
-2. After the download completes, run the .exe file to start the installation of the environment.  
+2. After the download, run the .exe file to start the installation of the environment.  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/anaconda/installation-anaconda-2.png)
 
-3. Continue the installation as shown in the following gif:  
+3. Follow the installation as shown in the following gif:  
   
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/anaconda/installation-anaconda-3.gif)
 
-4. We already have successfully installed the Anaconda environment! 
-We can see that we have installed some very useful tools such as Python, Jupyter Notebook and the pip package manager.  
+4. We have already successfully installed the Anaconda environment! 
+You can check that we have installed some very useful tools such as Python, Jupyter Notebook and the pip package manager.  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/anaconda/installation-anaconda-4.png)  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/anaconda/installation-anaconda-5.png)
 
-## 2. Visual Studio Code Installation
+## 2. Installation of Visual Studio Code
 
 1. Go to the official website of the [Visual Studio Code](https://code.visualstudio.com/Download) software and download the version compatible with our operating system.  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/vscode/installation-vscode-1.png)  
