@@ -119,35 +119,35 @@ You already have a copy of the MOSQITO repository in Your personal GitHub accoun
 
 ## 7. Synchronization of the Local Repository with GitHub
 
-At this point, we should have a copy of the MoSQITo repository in our personal GitHub and another locally, as well as a suitable development environment installed on our PC.
+At this point, you should have a copy of the MOSQITO repository in your personal GitHub and another locally, as well as a suitable development environment installed in your PC.
 The next step is to set up synchronization between GitHub and VSCode to manage changes between the local repository and the one hosted on GitHub.  
 
-1. In VSCode we create a test file (it can have a comment, a short code, ... whatever you want!) and we are going to incorporate it into our GitHub repository by making a first "commit".  
+1. In VSCode, create a test file (it may have a comment, a short code, or whatever you want!) and you are going to add it into your GitHub repository by making a first "commit".  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-vscode-sinc/vscode-github-sinc-1.png)  
 
-2. We go to the "Source Control" tab that we find in the left vertical bar, and we see that VSCode detects that there is a new file in the local repository that we can incorporate to the GitHub repository. To add these changes, we click on "+". Next, we will give a title to the commit that will incorporate the new changes to the GitHub repository. We confirm the changes as shown in the image.  
+2. Go to the "Source Control" tab, which is in the left vertical bar, and see that VSCode detects that there is a new file in the local repository. This file may be added to the GitHub repository. To add these changes, click on "+". Next, give a title to the commit that will incorporate the new changes to the GitHub repository. Confirm the changes as shown in the image.  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-vscode-sinc/vscode-github-sinc-2.png)  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-vscode-sinc/vscode-github-sinc-3.png)  
 
-3. As it is the first time that we are going to do a synchronization from VSCode, it is necessary to configure Git by setting up the data of our personal GitHub account. For this reason, a warning window appears, we click on "Open Git Log".  
+3. It is necessary to configure Git by setting up the data of our personal GitHub account, as it was the first time. For this reason, a warning window appears, click on "Open Git Log".  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-vscode-sinc/vscode-github-sinc-4.png)  
 
-4. In the "OUTPUT" tab we will find the commands that we must execute in a terminal to configure Git.  
+4. In the "OUTPUT" tab, find the commands that you must execute in a terminal to configure Git.  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-vscode-sinc/vscode-github-sinc-5.png)  
 
-5. We open a new terminal as shown in the image.  
+5. Open a new terminal as shown in the image.  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-vscode-sinc/vscode-github-sinc-6.png)  
 
-6. Once the new terminal is open, we execute the commands. (The GitHub account details shown in this tutorial are not real, they are just an example)  
+6. Once the new terminal is open, execute the commands. (The GitHub account details shown in this tutorial are not real, they are just an example)  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-vscode-sinc/vscode-github-sinc-7.png)  
 
-7. We are done configuring Git. Now we can see that in the "Source Control" tab there is a commit ready to be synchronized. We click on "Sync Changes". Since this is the first time, we need to authorize from GitHub for Git to update our remote repository. In the window that has been opened by clicking on "Sync Changes", we click on the "Sing in with your browser" button.  
+7. Git configuration is done. Now, you can see that in the "Source Control" tab there is a commit ready to be synchronized. Click on "Sync Changes". You need to authorize from GitHub for Git to update our remote repository because this is the first time. Click on the "Sing in with your browser" button, in the "Sync Changes" window.  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-vscode-sinc/vscode-github-sinc-8.png)  
 
-8. The browser opens, and we must authorize the use of Git in GitHub.  
+8. The browser opens, and you must authorize the use of Git in GitHub.  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-vscode-sinc/vscode-github-sinc-9.png)  
 
-9. Once the permissions are granted, if we go to our repository on GitHub, we can see that our first commit was successful. The configuration has been done correctly and for future commits it will not be necessary to repeat this whole process.  
+9. Once the permissions are granted, you can see that your first commit was successful. The configuration has been done correctly and for the next commits, it will not be necessary to repeat this whole process.  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-vscode-sinc/vscode-github-sinc-10.png)  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-vscode-sinc/vscode-github-sinc-11.png)  
 
