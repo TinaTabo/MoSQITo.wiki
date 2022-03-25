@@ -17,8 +17,8 @@ So, let's get started!...
  * [5. GitHub: Fork EOMYS MoSQITo Repository](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#5-github-fork-eomys-mosqito-repository)
  * [6. GitHub: Cloned the Repository using Visual Studio Code](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#6-github-cloned-the-repository-using-visual-studio-code)
  * [7. Synchronization of the Local Repository with GitHub](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#7-local-repository-synchronization-with-github)
- * [8. GitHub: How to Do a Merge (Synchronize changes in EOMYS main repository with our local repository)](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#8-github-how-to-do-a-merge-synchronize-changes-in-eomys-main-repository-with-our-local-repository)
- * [9. GitHub: How to Make a Pull Request (Incorporate the modifications in our local repository to the main EOMYS repository)](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#9-github-how-to-make-a-pull-request-incorporate-the-modifications-in-our-local-repository-to-the-main-eomys-repository)
+ * [8. GitHub: How to Do a Merge (Synchronize changes in EOMYS main repository with your local repository)](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#8-github-how-to-do-a-merge-synchronize-changes-in-eomys-main-repository-with-our-local-repository)
+ * [9. GitHub: How to Make a Pull Request (Incorporate the modifications in your local repository to the main EOMYS repository)](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial#9-github-how-to-make-a-pull-request-incorporate-the-modifications-in-our-local-repository-to-the-main-eomys-repository)
 
 ## 1. Installation of Anaconda Environment
 1. Go to the [Anaconda's](https://www.anaconda.com/products/individual?modal=commercial) website to download the software.  
@@ -152,42 +152,42 @@ The next step is to set up synchronization between GitHub and VSCode to manage c
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-vscode-sinc/vscode-github-sinc-11.png)  
 
 
-## 8. GitHub: How to Do a Merge (Synchronize changes in EOMYS main repository with our local repository)
+## 8. GitHub: How to Do a Merge (Synchronize changes in EOMYS main repository with your local repository)
 
-The MoSQITo project evolves thanks to the contributions of various programmers, so while you are developing your future contribution, the main repository can be updated and change code that may affect your next contribution. This is why it is important that your cloned repository stays up to date with the original repository. This can be achieved through a "Merge".
-To do a "Merge" there are two methods. Let's see an example for each:  
+The MOSQITO project evolves thanks to the contributions of several programmers, so while you are developing your future contribution, the main repository can be updated and change the code. This may affect your next contribution. Thus, your cloned repository should be updated to the original repository. This can be achieved through a "Merge".
+To do a "Merge", there are two methods. Let's see an example for each one:  
 
 - Method 1
-   1. On the GitHub platform, we open our MoSQITo repository and find the "Fetch upstream" button. We click on it and a small window opens where you can see a message saying that we can update our repository with 29 new commits (in this example) that have been incorporated into the original EOMYS ENGINEERING repository. Then we click on the "Fetch and Merge" button.  
+   1. In the GitHub platform, open your MOSQITO repository and find the "Fetch upstream" button. Click on it and a small window opens with a message regarding the update of your repository with 29 new commits (in this example), which have been added into the original EOMYS ENGINEERING repository. Then, click on the "Fetch and Merge" button.  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-merge/github-merge-1-1.png)  
 
-   2. The merge has been done successfully and our repository is up to date with the original.  
+   2. The merge has been done successfully and your repository is up to date with the original.  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-merge/github-merge-1-2.png)  
 
 - Method 2
-   1. As in Method 1, we check that there are 29 new commits in the original repository that we have not yet checked into our repository. In this case, we then go to the "Pull request" tab.  
+   1. Check the 29 new commits in the original repository that have not yet been checked into your repository. In this case, go to the "Pull request" tab.  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-merge/github-merge-2-1.png)  
 
-   2. We click on the "New pull request" button.  
+   2. Click on the "New pull request" button.  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-merge/github-merge-2-2.png)  
 
-   3. We add a title that will be the new merge, we verify that the synchronization will be conducted from the EOMYS MoSQITo repository to our personal repository, and we click on "Create pull request".  
+   3. Include a title for the new merge, verify that the synchronization is performed from the EOMYS MOSQITO repository to your personal repository, and click on "Create pull request".  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-merge/github-merge-2-3.png)  
 
-   4. We see that the merge has been created correctly but has not yet been executed. Its status is "open".  
+   4. See that the merge has been created correctly but has not yet been executed. Its status is "open".  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-merge/github-merge-2-4.png)  
 
-   5. We scroll to the end of the web page and here we can consider two options:
-      - Option 1: We can use the "Merge pull request" button. We click and the merge will be completed.
-      - Option 2: We can't use the "Merge pull request" button, so we have to do the merge manually using a terminal. To do this, click on the "view command line instructions" option. A list is displayed with the commands that we must execute in order to perform the merge. You can see the process in the following images:  
+   5. Scroll to the end of the web page and, there, consider two options:
+      - Option 1: Use the "Merge pull request" button. Click and the merge will be completed.
+      - Option 2: Do not use the "Merge pull request" button, and merge manually using a terminal. To do this, click on the "view command line instructions" option. A list is displayed with the commands that you must execute to perform the merge. See the process in the following images:  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-merge/github-merge-2-5.png)  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-merge/github-merge-2-6.gif)  
 
-   6. The Merge has been a success. We see that the repository is up to date with the original.  
+   6. The Merge has been a success. See that the repository is up to date with the original.  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-merge/github-merge-2-7.png)  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-merge/github-merge-2-8.png)  
 
-NOTE: In order for the MoSQITo library installed on your PC to work with the new updates, you will need to reinstall it. To do this, repeat the instructions in section 4 of this Tutorial.  
+NOTE: To install the MOSQITO library in your PC with the new updates, you need to re-install it. To do this, repeat the steps in Section 4.  
 
 ## 9. GitHub: How to Make a Pull Request (Incorporate the modifications in our local repository to the main EOMYS repository)
 
