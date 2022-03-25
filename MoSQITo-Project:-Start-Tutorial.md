@@ -23,38 +23,46 @@ So, let's get started!...
 ## 1. Installation of Anaconda Environment
 1. Go to the [Anaconda's](https://www.anaconda.com/products/individual?modal=commercial) website to download the software.  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/anaconda/installation-anaconda-1.png)  
-          Figure 1: Anaconda's website.
+Figure 1: Anaconda's website.
 
 2. After the download, run the .exe file to start the installation of the environment.  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/anaconda/installation-anaconda-2.png)  
-          Figure 2: Anaconda's download.
+Figure 2: Anaconda's download.
 
-3. Follow the installation as shown in the following gif:  
+3. Follow the installation as shown in the Figure 3:  
   
-![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/anaconda/installation-anaconda-3.gif)
+![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/anaconda/installation-anaconda-3.gif)  
+Figure 3: Installation steps of Anaconda.
 
 4. We have already successfully installed the Anaconda environment! 
 You can check that we have installed some very useful tools such as Python, Jupyter Notebook and the pip package manager.  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/anaconda/installation-anaconda-4.png)  
-![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/anaconda/installation-anaconda-5.png)
+Figure 4: Anaconda Navigatos.  
+![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/anaconda/installation-anaconda-5.png)  
+Figure 5: Python and Pip intalled versions.
 
 ## 2. Installation of Visual Studio Code
 
 1. Go to the official website of the [Visual Studio Code](https://code.visualstudio.com/Download) software and download the version which is compatible with our operating system.  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/vscode/installation-vscode-1.png)  
+Figure 6: Visual Studio Code's website.
 
 2. After the download, run the .exe file to start the installation.  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/vscode/installation-vscode-2.png)  
+Figure 7: VSCode's download.
 
-3. Continue the installation using the configuration that you can see in the following gif:  
+3. Continue the installation using the configuration that you can see in the Figure 8:  
   
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/vscode/installation-vscode-3.gif)  
+Figure 8: Installation steps of VSCode.
 
 4. When the installation is done, the program automatically executed.  
 ![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/vscode/installation-vscode-4.png)  
+Figure 9: VSCode interface.
 
 5. Next, go to the plugin store, look for the plugin to develop code in Python language and install it. Then, you can create Python programs with all the [advantages of VSCode](https://code.visualstudio.com/docs/editor/whyvscode#:~:text=With%20support%20for%20hundreds%20of,navigate%20your%20code%20with%20ease.)!  
-![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/vscode/installation-vscode-5.png)
+![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/vscode/installation-vscode-5.png)  
+Figure 10: Plugin store of VSCode.
 
 ## 3. Installation of Git
 
