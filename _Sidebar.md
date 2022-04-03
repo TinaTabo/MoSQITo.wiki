@@ -2,4 +2,4 @@
 
 ## Documentation
 
-* [Start Tutorial](https://github.com/TinaTabo/MoSQITo/wiki/MoSQITo-Project:-Start-Tutorial)
+* [Start Tutorial](https://github.com/TinaTabo/MoSQITo/wiki/MOSQITO-Project:-Start-Tutorial)
