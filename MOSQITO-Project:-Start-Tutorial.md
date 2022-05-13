@@ -236,7 +236,27 @@ NOTE: To install the MOSQITO library in your PC with the new updates, you need t
 
 ## 9. GitHub: How to Make a Pull Request (Incorporate the modifications in our local repository to the main EOMYS repository)
 
-![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/coming-soon.png)
+Once we have finished developing the new tool in our local repository, it is necessary to incorporate it into the main repository. To do so, it is necessary to make a "pull request" following the steps below:  
+   1. Go to the "Pull request" tab.  
+![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-pullrequest/github-pullrequest-1.png)  
+Figure 46: MOSQITO local repository.  
+
+   2. Let's create a new pull request by clicking on the green button "New pull request".  
+![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-pullrequest/github-pullrequest-2.png)  
+Figure 47: Pull request tab.  
+
+   3. We make sure that the merge will be performed to the main EOMYS repository from our local repository and click on the "Create pull request" button.  
+![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-pullrequest/github-pullrequest-3.png)  
+Figure 48: Create pull request.  
+
+   4. Create the pull request by adding a title that describes it, and then click on the green "Create pull request" button that is enabled after adding the title.  
+![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-pullrequest/github-pullrequest-4.png)  
+Figure 49: Create pull request.  
+
+   5. The pull request has been successfully created and is now open waiting for the main MOSQITO developer accept the incorporation of our code to the main EOMYS repository.  
+![](https://github.com/TinaTabo/MoSQITo/blob/master/wiki/img/start-tutorial/github-pullrequest/github-pullrequest-4.png)  
+Figure 50: Pull request created and open for acceptance.  
+
 
 ## Authors
 - [Cristina Taboada Mayo](https://github.com/TinaTabo)
